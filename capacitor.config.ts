@@ -1,0 +1,1 @@
+import { CapacitorConfig } from '@capacitor/cli'; const config: CapacitorConfig = { appId: 'com.example.brobot_ai', appName: 'BroBot AI', webDir: 'dist/fusion-angular-tailwind-starter/browser' }; export default config;
